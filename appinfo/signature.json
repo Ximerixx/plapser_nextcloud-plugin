@@ -1,0 +1,14 @@
+{
+    "hashes": {
+        "appinfo/info.xml": "sha256:placeholder",
+        "lib/AppInfo/Application.php": "sha256:placeholder",
+        "lib/BackgroundJob/SyncJob.php": "sha256:placeholder",
+        "lib/Controller/AdminController.php": "sha256:placeholder",
+        "lib/Db/Mapper.php": "sha256:placeholder",
+        "lib/Routes.php": "sha256:placeholder",
+        "lib/Service/CalendarService.php": "sha256:placeholder",
+        "lib/Service/PlapserApiService.php": "sha256:placeholder",
+        "templates/admin.php": "sha256:placeholder",
+        "composer.json": "sha256:placeholder"
+    }
+}

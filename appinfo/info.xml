@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<info>
+    <id>plapser_calendar</id>
+    <name>Plapser Calendar Sync</name>
+    <summary>Syncs external schedule data from Plapser API to Nextcloud group calendars</summary>
+    <description>
+        This app integrates with the Plapser API to automatically create and update 
+        shared calendars for Nextcloud groups based on external schedule data. 
+        It supports configurable update intervals and group mappings.
+    </description>
+    <version>1.0.0</version>
+    <licence>AGPL</licence>
+    <author>Plapser Integration</author>
+    <category>productivity</category>
+    <website>https://api.durka.su</website>
+    <repository>https://github.com/Ximerixx/plapser_nextcloud-plugin</repository>
+    
+    <dependencies>
+        <nextcloud min-version="25"/>
+    </dependencies>
+    
+    <background-jobs>
+        <job>OCA\PlapserCalendar\BackgroundJob\SyncJob</job>
+    </background-jobs>
+    
+    <admin>OCA\PlapserCalendar\Controller\AdminController</admin>
+    
+</info>
